@@ -2,7 +2,7 @@
 
 ### By : Diyang Raditya Anwar
 - My LinkedIn Profile is right [here](https://www.linkedin.com/in/diyangdra/)
-- My Contract is in this [Link](ST39NPKG7ZNQRM0BQHBY4WSB68SEZV8JCFQQJTF0A.smart-contracts-charity-fund)
+- My Contract is in this Link : ST39NPKG7ZNQRM0BQHBY4WSB68SEZV8JCFQQJTF0A.smart-contracts-charity-fund
 
 ## Project Problem Statement
 
